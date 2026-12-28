@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 2:19 a.m. you iced your knee with my frozen peas in my light, "
-    "then put them back, so I renamed dinner 'knee-flavored.'"
+    "At 2:47 a.m. you drank pickle brine straight from the jar in my light, "
+    "so I relabeled it 'soup' to make the lie official."
 )
 
 
